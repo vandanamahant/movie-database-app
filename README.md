@@ -29,7 +29,7 @@ A clean and responsive React application to explore movies, view details, and se
 
 2.  **Navigate to the project directory:**
     ```bash
-    cd The Movie database
+    cd "The Movie database"
     ```
 
 3.  **Install dependencies:**
