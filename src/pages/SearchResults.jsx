@@ -58,12 +58,9 @@ const SearchResults = () => {
               className="movie-card"
             >
               <img
-                // src={m.poster_path ? `${IMAGE_BASE_URL}${m.poster_path}` : FALLBACK_IMAGE}
-                // src={m.poster_path ? `${IMAGE_BASE_URL}${m.poster_path}` : "no-image.png"}
                 src={m.poster_path ? `${IMAGE_BASE_URL}${m.poster_path}` : noImage}
                 alt={m.title}
                 className="poster"
-                // onError={(e) => { e.target.src = "no-image.png"; }}
                 onError={(e) => { e.target.src = noImage; }}
               />
               <h3>{m.title}</h3>
