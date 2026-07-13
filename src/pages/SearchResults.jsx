@@ -3,6 +3,9 @@ import { useParams, Link } from "react-router-dom";
 import { useDebounce } from "../hooks/useDebounce";
 import { fetchDataFromApi, IMAGE_BASE_URL, FALLBACK_IMAGE } from "../utils/api";
 import noImage from '../assets/no-image.png';
+import { MESSAGES } from "../utils/constants";
+import { MdSearchOff } from "react-icons/md";
+
 
 const SearchResults = () => {
   const { query } = useParams();
@@ -73,7 +76,8 @@ const SearchResults = () => {
 
       {!loading && results.length === 0 && (
         <div className="no-results">
-          <h3>movie not faound</h3>
+          <MdSearchOff style={{ fontSize: '3rem', marginBottom: '10px' }} />
+          <h3>{MESSAGES.NOT_FOUND}</h3>
         </div>
       )}
 
